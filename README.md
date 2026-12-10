@@ -1,5 +1,7 @@
 # HLS Proxy для Android (TV / телефон)
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 APK-обёртка, которая запускает локальный сервис **[HLS Proxy](https://www.hls-proxy.com/) 8.4.8** прямо на Android-устройстве — без Termux, root и ручной настройки. Предназначена для буферизации IPTV-потоков на приставке.
 
 Делает то же, что инструкция для Termux, но в виде обычного приложения:
@@ -54,3 +56,13 @@ app/src/main/assets/hls/plugins/...
 3. Установить (через файловый менеджер или `adb install`).
 4. Открыть приложение → **Пуск**. Разрешить автозапуск/работу в фоне при запросе.
 5. На другом устройстве открыть `http://IP_ПРИСТАВКИ:9393` и настроить плейлисты.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
